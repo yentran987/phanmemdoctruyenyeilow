@@ -1,0 +1,17 @@
+C:\Users\Hai Yen\source\repos\PhamMemDocTruyenYelLow\PhamMemDocTruyenYelLow\bin\Debug\PhamMemDocTruyenYelLow.exe.config
+C:\Users\Hai Yen\source\repos\PhamMemDocTruyenYelLow\PhamMemDocTruyenYelLow\bin\Debug\PhamMemDocTruyenYelLow.exe
+C:\Users\Hai Yen\source\repos\PhamMemDocTruyenYelLow\PhamMemDocTruyenYelLow\bin\Debug\PhamMemDocTruyenYelLow.pdb
+C:\Users\Hai Yen\source\repos\PhamMemDocTruyenYelLow\PhamMemDocTruyenYelLow\obj\Debug\PhamMemDocTruyenYelLow.csprojAssemblyReference.cache
+C:\Users\Hai Yen\source\repos\PhamMemDocTruyenYelLow\PhamMemDocTruyenYelLow\obj\Debug\PhamMemDocTruyenYelLow.frmDangNhap.resources
+C:\Users\Hai Yen\source\repos\PhamMemDocTruyenYelLow\PhamMemDocTruyenYelLow\obj\Debug\PhamMemDocTruyenYelLow.frmGiaodienchinh.resources
+C:\Users\Hai Yen\source\repos\PhamMemDocTruyenYelLow\PhamMemDocTruyenYelLow\obj\Debug\PhamMemDocTruyenYelLow.Properties.Resources.resources
+C:\Users\Hai Yen\source\repos\PhamMemDocTruyenYelLow\PhamMemDocTruyenYelLow\obj\Debug\PhamMemDocTruyenYelLow.csproj.GenerateResource.cache
+C:\Users\Hai Yen\source\repos\PhamMemDocTruyenYelLow\PhamMemDocTruyenYelLow\obj\Debug\PhamMemDocTruyenYelLow.csproj.CoreCompileInputs.cache
+C:\Users\Hai Yen\source\repos\PhamMemDocTruyenYelLow\PhamMemDocTruyenYelLow\obj\Debug\PhamMemDocTruyenYelLow.exe
+C:\Users\Hai Yen\source\repos\PhamMemDocTruyenYelLow\PhamMemDocTruyenYelLow\obj\Debug\PhamMemDocTruyenYelLow.pdb
+C:\Users\Hai Yen\source\repos\PhamMemDocTruyenYelLow\PhamMemDocTruyenYelLow\obj\Debug\PhamMemDocTruyenYelLow.frmTimkiem.resources
+C:\Users\Hai Yen\source\repos\PhamMemDocTruyenYelLow\PhamMemDocTruyenYelLow\obj\Debug\PhamMemDocTruyenYelLow.frmTonghop.resources
+C:\Users\Hai Yen\source\repos\PhamMemDocTruyenYelLow\PhamMemDocTruyenYelLow\obj\Debug\PhamMemDocTruyenYelLow.frmBangXepHang.resources
+C:\Users\Hai Yen\source\repos\PhamMemDocTruyenYelLow\PhamMemDocTruyenYelLow\obj\Debug\PhamMemDocTruyenYelLow.frmlichsudoc.resources
+C:\Users\Hai Yen\source\repos\PhamMemDocTruyenYelLow\PhamMemDocTruyenYelLow\obj\Debug\PhamMemDocTruyenYelLow.frmChuongtruyen.resources
+C:\Users\Hai Yen\source\repos\PhamMemDocTruyenYelLow\PhamMemDocTruyenYelLow\obj\Debug\PhamMemDocTruyenYelLow.frmDangkyngay.resources
