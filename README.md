@@ -1,2 +1,3 @@
 # phanmemdoctruyenyeilow
-C# cơ bản
+C#, SQL
+
